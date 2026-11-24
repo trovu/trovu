@@ -5139,7 +5139,7 @@ gr 0:
   examples:
   - description: Go to the homepage
 gr 1:
-  url: https://www.goodreads.com/search?utf8=%E2%9C%93&query=<query>
+  url: https://www.goodreads.com/search?&q=<query>
   include:
   - key: gr 0
   examples:
