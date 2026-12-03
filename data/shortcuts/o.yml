@@ -12456,7 +12456,7 @@ yifi 0:
   examples:
   - description: Go to the homepage
 yifi 1:
-  url: https://en.yts-official.cc/browse-movies?keyword=<movie>
+  url: https://en.yify.sc/search?q=<movie>
   include: yifi 0
   examples:
   - arguments: metropolis

@@ -14,6 +14,11 @@
     query: g bar,baz
   response:
     redirectUrl: https://www.google.com/search?hl=en&q=bar%2Cbaz&ie=utf-8
+- title: yifi 1
+  env:
+    query: yifi sdfsdfsdf
+  response:
+    redirectUrl: https://en.yify.sc/search?q=sdfsdfsdf
 - title: db 4
   env:
     language: de
