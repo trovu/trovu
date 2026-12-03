@@ -12456,11 +12456,14 @@ yifi 0:
   examples:
   - description: Go to the homepage
 yifi 1:
-  url: https://en.yts-official.cc/browse-movies?keyword=<movie>
+  url: https://en.yify.sc/search?q=<movie>
+  tests:
+  - arguments: Big Buck Bunny
+    expect: '<title>Search: Big Buck Bunny'
   include: yifi 0
   examples:
-  - arguments: metropolis
-    description: Search for "metropolis"
+  - arguments: Big Buck Bunny
+    description: Search for "Big Buck Bunny"
 yim 1:
   url: https://images.search.yahoo.com/search/images?p=<query>
   title: Yahoo Images
