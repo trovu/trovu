@@ -12458,12 +12458,12 @@ yifi 0:
 yifi 1:
   url: https://en.yify.sc/search?q=<movie>
   tests:
-  - arguments: sdfsdfsdf
-    expect: '<title>Search: sdfsdfsdf - YIFY</title>'
+  - arguments: Big Buck Bunny
+    expect: '<title>Search: Big Buck Bunny - YIFY</title>'
   include: yifi 0
   examples:
-  - arguments: metropolis
-    description: Search for "metropolis"
+  - arguments: Big Buck Bunny
+    description: Search for "Big Buck Bunny"
 yim 1:
   url: https://images.search.yahoo.com/search/images?p=<query>
   title: Yahoo Images
