@@ -12459,7 +12459,7 @@ yifi 1:
   url: https://en.yify.sc/search?q=<movie>
   tests:
   - arguments: Big Buck Bunny
-    expect: '<title>Search: Big Buck Bunny - YIFY</title>'
+    expect: '<title>Search: Big Buck Bunny'
   include: yifi 0
   examples:
   - arguments: Big Buck Bunny

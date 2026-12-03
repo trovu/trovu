@@ -134,6 +134,13 @@ Be careful with rewrite commands:
 
 These can rewrite many YAML files. Use them intentionally and review diffs closely.
 
+### Live Shortcut Tests
+
+- Add the case to the shortcut's `tests:` list in its namespace YAML file. Use `tests/calls.yml` for redirect engine coverage.
+- Choose a meaningful argument and reuse a suitable shortcut example when available. For film and torrent searches, prefer a recognizable public-domain or openly licensed film.
+- Use the shortest distinctive fragment of the live response that confirms the search worked. A title prefix containing the search term is often enough. `expect` is a regular expression, so escape metacharacters that should match literally.
+- Verify the case with `npm run test-shortcuts -- --filter '<namespace>.<keyword> <argcount>' --verbose`.
+
 ## Coding Conventions
 
 - Follow the existing style:
