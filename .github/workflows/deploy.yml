@@ -24,7 +24,8 @@ jobs:
         with:
           node-version-file: .nvmrc
       - run: npm clean-install
-      - run: npm audit signatures
+      # npm 11 verifies certificate-backed provenance when the registry returns it by itself.
+      - run: npm exec --yes --package=npm@11.21.3 -- npm audit signatures
       - run: npx playwright install --with-deps chromium
       - run: npm run lint-yaml
       - name: Check code formatting
