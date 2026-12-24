@@ -16,12 +16,12 @@ pinfo 0:
   - description: Odpri začetno stran
 pinfo 1:
   url: https://priceinfo.si/search?q=<izdelek>
+  tests:
+  - arguments: Galaxy Watch5 Pro
+    expect: <title>Galaxy Watch5 Pro
   include: pinfo 0
   examples:
   - arguments: Galaxy Watch5 Pro
     description: Primerjaj cene ure Galaxy Watch5 Pro
   - arguments: '4719331356255'
     description: Poišči grafično kartico po črtni kodi
-  tests:
-  - arguments: Galaxy Watch5 Pro
-    expect: <title>Galaxy Watch5 Pro
