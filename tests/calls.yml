@@ -168,3 +168,24 @@
           local 1: https://www.google.com/search?hl=en&q=<query>%200&ie=utf-8
   response:
     redirectUrl: https://www.google.com/search?hl=en&q=foo%200&ie=utf-8
+- title: Health Vietnam default planet namespace search
+  env:
+    language: en
+    country: us
+    query: hvn bmi
+  response:
+    redirectUrl: https://healthvietnam.com/en/search?q=bmi
+- title: Health Vietnam Vietnamese namespace search
+  env:
+    language: vi
+    country: vn
+    query: hvn tiểu đường
+  response:
+    redirectUrl: https://healthvietnam.com/vi/search?q=ti%E1%BB%83u%20%C4%91%C6%B0%E1%BB%9Dng
+- title: Health Vietnam homepage shortcut
+  env:
+    language: en
+    country: us
+    query: hvn
+  response:
+    redirectUrl: https://healthvietnam.com/en/

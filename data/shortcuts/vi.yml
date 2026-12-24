@@ -7,6 +7,22 @@ frv 1:
   include:
     key: frv 1
     namespace: ar
+hvn 0:
+  url: https://healthvietnam.com/vi/
+  title: Health Vietnam (Tiếng Việt)
+  description: Công cụ tính toán lâm sàng, bài trắc nghiệm sức khỏe và danh bạ y tế Việt Nam.
+  tags:
+  - health
+  - medicine
+  - vietnamese
+  examples:
+  - description: Go to the homepage
+hvn 1:
+  url: https://healthvietnam.com/vi/search?q=<query>
+  include: hvn 0
+  examples:
+  - arguments: bmi
+    description: Search Health Vietnam (Vietnamese) for "bmi"
 ygl 0:
   url: https://youglish.com/vietnamese
   title: YouGlish, Vietnamese
