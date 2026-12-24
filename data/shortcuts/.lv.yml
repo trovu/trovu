@@ -7,3 +7,21 @@ jw 1:
   examples:
   - arguments: simpsons
     description: Search for "simpsons"
+pi 0:
+  url: https://priceinfo.lv/
+  title: PriceInfo Latvija
+  tags:
+  - shopping
+  examples:
+  - description: Atvērt sākumlapu
+pi 1:
+  url: https://priceinfo.lv/search?q=<prece>
+  tests:
+  - arguments: RTX 5060 Ti
+    expect: <title>RTX 5060 Ti
+  include: pi 0
+  examples:
+  - arguments: RTX 5060 Ti
+    description: Salīdzināt RTX 5060 Ti videokaršu cenas
+  - arguments: '4719331356255'
+    description: Meklēt videokarti pēc svītrkoda

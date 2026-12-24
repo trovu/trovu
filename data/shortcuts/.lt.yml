@@ -7,3 +7,21 @@ jw 1:
   examples:
   - arguments: simpsons
     description: Search for "simpsons"
+pi 0:
+  url: https://priceinfo.lt/
+  title: PriceInfo Lietuva
+  tags:
+  - shopping
+  examples:
+  - description: Atverti pradžios puslapį
+pi 1:
+  url: https://priceinfo.lt/search?q=<prekė>
+  tests:
+  - arguments: Philips Hue E27
+    expect: <title>Philips Hue E27
+  include: pi 0
+  examples:
+  - arguments: Philips Hue E27
+    description: Palyginti „Philips Hue E27“ lempučių kainas
+  - arguments: '4719331356255'
+    description: Rasti vaizdo plokštę pagal brūkšninį kodą
