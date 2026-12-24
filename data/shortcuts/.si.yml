@@ -7,19 +7,19 @@ jw 1:
   examples:
   - arguments: simpsons
     description: Search for "simpsons"
-pinfo 0:
+pi 0:
   url: https://priceinfo.si/
   title: PriceInfo Slovenija
   tags:
   - shopping
   examples:
   - description: Odpri začetno stran
-pinfo 1:
+pi 1:
   url: https://priceinfo.si/search?q=<izdelek>
   tests:
   - arguments: Galaxy Watch5 Pro
     expect: <title>Galaxy Watch5 Pro
-  include: pinfo 0
+  include: pi 0
   examples:
   - arguments: Galaxy Watch5 Pro
     description: Primerjaj cene ure Galaxy Watch5 Pro
