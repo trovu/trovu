@@ -7409,6 +7409,20 @@ nag 0:
 nag 1:
   url: https://www.google.com/search?hl=<$language>&q=<query>%20site:library.nagios.com
   include: nag 0
+nano 0:
+  url: https://nanexplorer.com/nano
+  title: Nano (XNO) Blockchain Explorer
+  tags:
+  - cryptocurrency
+  - nano
+  examples:
+  - description: Go to the homepage
+nano 1:
+  url: https://nanexplorer.com/nano/accounts/<address>
+  include: nano 0
+  examples:
+  - arguments: nano_3t6k35gi95xu6tergt6p69ck76ogmitsa8mnijtpxm9fkcm736xtoncuohr3
+    description: Lookup the Nano genesis account nano_3t6k35gi95xu6tergt6p69ck76ogmitsa8mnijtpxm9fkcm736xtoncuohr3
 nb 0:
   include:
   - key: nb 0
