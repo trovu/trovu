@@ -11903,6 +11903,21 @@ wissen 1:
 wit 1:
   url: https://it.wikipedia.org/wiki/Special:Search?go=Article&search=<article>
   title: Wikipedia Italia
+wl 0:
+  url: https://welib.gl/
+  title: WeLib
+  tags:
+  - ebooks
+  - library
+  examples:
+  - description: Go to the homepage
+  description: Large open library
+wl 1:
+  url: https://welib.gl/search?q=<query>
+  include: wl 0
+  examples:
+  - arguments: werner herzog
+    description: Search for books by Werner Herzog
 wle 1:
   url: https://www.google.com/search?hl=<$language>&ie=utf-8&btnI=1&q=site%3Aen.wikipedia.org+intitle%3A"list+of"+intitle%3A"episodes"+<title>
   title: Wikipedia, List of episodes
