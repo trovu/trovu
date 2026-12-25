@@ -168,3 +168,8 @@
           local 1: https://www.google.com/search?hl=en&q=<query>%200&ie=utf-8
   response:
     redirectUrl: https://www.google.com/search?hl=en&q=foo%200&ie=utf-8
+- title: Nano explorer account lookup
+  env:
+    query: nano nano_3t6k35gi95xu6tergt6p69ck76ogmitsa8mnijtpxm9fkcm736xtoncuohr3
+  response:
+    redirectUrl: https://nanexplorer.com/nano/accounts/nano_3t6k35gi95xu6tergt6p69ck76ogmitsa8mnijtpxm9fkcm736xtoncuohr3
