@@ -1,4 +1,18 @@
 # yaml-language-server: $schema=https://trovu.net/schema/shortcuts.yml
+cpsp 1:
+  url: https://copysprig.com/es/simbolos/#find=<símbolo>
+  title: Símbolos Unicode de CopySprig
+  description: Busca un símbolo por nombre o código Unicode (U+2606) y cópialo como texto.
+  tests:
+  - arguments: corazón blanco
+    expect: Copiar Corazón blanco
+  tags:
+  - character
+  - symbols
+  - unicode
+  examples:
+  - arguments: corazón blanco
+    description: Buscar el corazón blanco ♡
 dep 1:
   deprecated:
     alternative:

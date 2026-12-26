@@ -1748,6 +1748,20 @@ cppc 0:
 cppc 1:
   url: https://www.cplusplus.com/search.do?q=<query>
   include: cppc 0
+cpsp 1:
+  url: https://copysprig.com/symbols/#find=<symbol>
+  title: CopySprig Unicode symbols
+  description: Find a symbol by name or code point (U+2606) and copy it as text.
+  tests:
+  - arguments: white star
+    expect: Copy White star
+  tags:
+  - character
+  - symbols
+  - unicode
+  examples:
+  - arguments: white star
+    description: Find the outline star ☆
 cr 0:
   deprecated:
     alternative:
