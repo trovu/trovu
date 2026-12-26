@@ -7,3 +7,21 @@ jw 1:
   examples:
   - arguments: simpsons
     description: Search for "simpsons"
+pi 0:
+  url: https://priceinfo.ee/
+  title: PriceInfo Eesti
+  tags:
+  - shopping
+  examples:
+  - description: Ava avaleht
+pi 1:
+  url: https://priceinfo.ee/search?q=<toode>
+  tests:
+  - arguments: AirPods 4
+    expect: <title>AirPods 4
+  include: pi 0
+  examples:
+  - arguments: AirPods 4
+    description: Otsi AirPods 4 kõrvaklappe
+  - arguments: '4719331356255'
+    description: Otsi graafikakaarti vöötkoodi järgi
