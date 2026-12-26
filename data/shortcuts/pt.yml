@@ -1,4 +1,18 @@
 # yaml-language-server: $schema=https://trovu.net/schema/shortcuts.yml
+cpsp 1:
+  url: https://copysprig.com/pt/simbolos/#find=<símbolo>
+  title: Símbolos Unicode do CopySprig
+  description: Busque um símbolo pelo nome ou código Unicode (U+2606) e copie como texto.
+  tests:
+  - arguments: espiral
+    expect: Copiar Ciclone em espiral
+  tags:
+  - character
+  - symbols
+  - unicode
+  examples:
+  - arguments: espiral
+    description: Encontrar o emoji de ciclone 🌀
 frv 0:
   include:
     key: frv 0
