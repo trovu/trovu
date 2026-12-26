@@ -5785,6 +5785,23 @@ hu 1:
     namespace: pns
   - key: hu 1
     namespace: pka
+hvn 0:
+  url: https://healthvietnam.com/en/
+  title: Health Vietnam
+  description: Browser-private clinical calculators, evidence-based health quizzes, and a Vietnam medical directory.
+  tags:
+  - calculator
+  - health
+  - medicine
+  - reference
+  examples:
+  - description: Go to the homepage
+hvn 1:
+  url: https://healthvietnam.com/en/search?q=<query>
+  include: hvn 0
+  examples:
+  - arguments: bmi
+    description: Search Health Vietnam for "bmi"
 hy 0:
   include:
   - key: hy 0
