@@ -7,3 +7,21 @@ jw 1:
   examples:
   - arguments: simpsons
     description: Search for "simpsons"
+pi 0:
+  url: https://priceinfo.ro/
+  title: PriceInfo România
+  tags:
+  - shopping
+  examples:
+  - description: Deschide pagina principală
+pi 1:
+  url: https://priceinfo.ro/search?q=<produs>
+  tests:
+  - arguments: HDW-FSM45710AWD
+    expect: <title>HDW-FSM45710AWD
+  include: pi 0
+  examples:
+  - arguments: HDW-FSM45710AWD
+    description: Compară prețurile pentru mașina de spălat vase Heinner
+  - arguments: '4719331356255'
+    description: Caută o placă video după codul de bare
