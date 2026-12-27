@@ -19,6 +19,8 @@ pi 1:
   tests:
   - arguments: HDW-FSM45710AWD
     expect: <title>HDW-FSM45710AWD
+  - arguments: '4719331356255'
+    expect: <title>GIGABYTE GV-N506TWF2-16GD
   include: pi 0
   examples:
   - arguments: HDW-FSM45710AWD
